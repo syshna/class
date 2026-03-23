@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>6-A</title>
+    <script src="java.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="containerM">
+    <h2>6-A</h2>
+    <div class="menu">
+        <div onclick="change(0)" class="links active">головна</div>
+        <div onclick="change(1)" class="links">вчителі</div>
+        <div  onclick="
+            window.location.href= 'students.html';"
+            onclick="change(2)" class="links">учні</div>
+    </div>
+    </div>
+
+
+    <div class="time">
+        <div class="timetable">Розклад</div>
+        <div class="day">Понеділок</div>
+        <div class="bb">
+            <div onclick="prevday()" class="arrow">⠀<⠀</div>
+            <div class="objects">
+                <div class="object">1.Інформатика<br>Німецька</div>
+                <div class="object">2.Українська</div>
+                <div class="object">3.Англійська</div>
+                <div class="object">4.Англійська</div>
+                <div class="object">5.Технології</div>
+                <div class="object">6.Німецька<br>Інформатика</div>
+            </div>
+            <div onclick="nextday()" class="arrow">⠀>⠀</div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>6-A students</title>
+    <script src="java.js" defer></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="containerM">
+        <h2>6-A</h2>
+        <div class="menu">
+            <div onclick="
+            window.location.href= 'index.html';"
+            onclick="change(0)" onclick="change(0)" class="links">головна</div>
+            <div onclick="change(1)" class="links">вчителі</div>
+            <div onclick="change(2)"  class="links active">учні</div>
+        </div>
+    </div>
+    <div class="main">
+        <div class="left">
+            <img src="students/varvara.jpg" alt="" class="photo">
+        </div>
+        <div class="right">
+            <div class="name">Варвара Пархоменко</div>
+            <div class="facts">Я граю на саксофоні</div>
+            <div class="facts">Я займаюся у цирковій студії</div>
+            <div class="facts">У мене є дві сестри</div>
+            <div class="facts">Я люблю малювати</div>
+            <div class="facts">Я боюся висоти</div>
+        </div>
+    </div>
+
+   
+<div class="player">
+
+    <audio id="audio">
+    <source src="/songs/varvara.mp3" type="audio/mpeg">
+    </audio>
+    
+    <div class="controls">
+    <i class="fa-solid fa-backward"></i>
+    
+    <i id="plaz" class="fa-solid fa-circle-play play" onclick="playPause()"></i>
+    
+    <i class="fa-solid fa-forward"></i>
+    </div>
+    
+
+    
+    </div>
+</body>
+</html>

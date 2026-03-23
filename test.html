@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+
+<!-- иконки -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+body{
+background:#000;
+color:white;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+font-family:Arial;
+}
+
+.player{
+width:500px;
+text-align:center;
+}
+
+.controls{
+font-size:28px;
+display:flex;
+justify-content:center;
+gap:25px;
+cursor:pointer;
+}
+
+.play{
+font-size:40px;
+}
+
+.progress{
+width:100%;
+margin-top:15px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="player">
+
+<audio id="audio">
+<source src="song.mp3" type="audio/mpeg">
+</audio>
+
+<div class="controls">
+<i class="fa-solid fa-shuffle"></i>
+<i class="fa-solid fa-backward"></i>
+
+<i class="fa-solid fa-circle-play play" onclick="playPause()"></i>
+
+<i class="fa-solid fa-forward"></i>
+<i class="fa-solid fa-repeat"></i>
+</div>
+
+<input type="range" id="progress" class="progress" value="0">
+
+</div>
+
+<script>
+let audio = document.getElementById("audio");
+let progress = document.getElementById("progress");
+
+function playPause(){
+if(audio.paused){
+audio.play();
+}else{
+audio.pause();
+}
+}
+
+audio.ontimeupdate = function(){
+progress.value = (audio.currentTime / audio.duration) * 100;
+}
+
+progress.oninput = function(){
+audio.currentTime = (progress.value / 100) * audio.duration;
+}
+</script>
+
+</body>
+</html>
